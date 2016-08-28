@@ -11,8 +11,9 @@ Follow these basic steps
 * Flash the zip file
 * Profit
 
-## Download
-Go to [downloads](https://github.com/GuneetAtwal/kernel_kiwi/wiki/Downlod) section
+## Download & Changelog
+Go to [downloads](https://github.com/GuneetAtwal/kernel_kiwi/wiki/Downlods) section to download the latest version and check the changelog.
+
 ## Info
 To know about the background of the project and my goals for this project go to [info](https://github.com/GuneetAtwal/kernel_kiwi/wiki/Info) page.
 
