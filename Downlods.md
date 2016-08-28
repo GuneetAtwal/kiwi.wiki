@@ -24,7 +24,7 @@ If any link is down report me!
 * Fixed various warnings in the source
 
 
-Download: [:arrow_down:](https://www.androidfilehost.com/?fid=24686681827313244)        
+**Download here**: [:arrow_down:](https://www.androidfilehost.com/?fid=24686681827313244)        
 
 ***
 
@@ -41,4 +41,4 @@ Download: [:arrow_down:](https://www.androidfilehost.com/?fid=24686681827313244)
 * Many randon and random32 patches
 * Merged arm64 power efficiency patches by Nvidea
 
-Download: [:arrow_down:](https://www.androidfilehost.com/?fid=24686681827313031)
+**Download here**: [:arrow_down:](https://www.androidfilehost.com/?fid=24686681827313031)
