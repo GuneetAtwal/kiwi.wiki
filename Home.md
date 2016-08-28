@@ -5,7 +5,9 @@ Before proceeding or doing anything take a look at the [disclaimer](https://gith
 ## Installation & Compatibility
 This kernel is based on CM sources of Kiwi and will only be compatible with CM and cm based roms.
 I use anykernel method to avoid incompatibilty but this also means that you can't dirty flash this kernel over other kernel(s).
-
+### How to install?
+* Flash zip file in recovery
+* Profit
 ## Download & Changelog
 Go to [downloads](https://github.com/GuneetAtwal/kernel_kiwi/wiki/Downlods) section to download the latest version and check the changelog.
 
