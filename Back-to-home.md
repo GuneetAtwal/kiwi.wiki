@@ -1,1 +1,0 @@
-[back to home](https://github.com/GuneetAtwal/kernel_kiwi/wiki)
