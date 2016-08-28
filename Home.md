@@ -8,13 +8,11 @@ I use anykernel method to avoid incompatibilty but this also means that you can'
 
 ### How to install?
 Follow these basic steps
-* Download the zip
-* Go to recovery
-* Wipe Dalvik cache
 * Flash the zip file
-* Reboot
 * Profit
 
+## Download
+Go to [downloads](https://github.com/GuneetAtwal/kernel_kiwi/wiki/Downlod) section
 ## Info
 To know about the background of the project and my goals for this project go to [info](https://github.com/GuneetAtwal/kernel_kiwi/wiki/Info) page.
 
