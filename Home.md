@@ -10,7 +10,7 @@ I use anykernel method to avoid incompatibilty but this also means that you can'
 * Profit
 
 ## Download & Changelog
-Go to [downloads](https://github.com/GuneetAtwal/kernel_kiwi/wiki/Downlods) section to download the latest version and check the changelog.
+Go to [downloads](https://github.com/GuneetAtwal/kiwi/wiki/Downloads) section to download the latest version and check the changelog.
 
 ## Info
 To know about the background of the project and my goals for this project go to [info](https://github.com/GuneetAtwal/kernel_kiwi/wiki/Info) page.
